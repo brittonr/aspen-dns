@@ -9,7 +9,7 @@ resolver = "3"
 # Aspen dependencies (from aspen monorepo)
 aspen-core = { git = "https://github.com/brittonr/aspen.git", branch = "main" }
 aspen-testing = { git = "https://github.com/brittonr/aspen.git", branch = "main" }
-aspen-client-api = { git = "https://github.com/brittonr/aspen.git", branch = "main" }
+aspen-client-api = { git = "https://github.com/brittonr/aspen.git", branch = "main", default-features = false }
 aspen-wasm-guest-sdk = { git = "https://github.com/brittonr/aspen.git", branch = "main" }
 
 schemars = "0.8"
