@@ -1,0 +1,15 @@
+[workspace]
+members = [
+    "crates/aspen-dns",
+    "crates/aspen-dns-plugin",
+]
+resolver = "3"
+
+[workspace.dependencies]
+# Aspen dependencies (from aspen monorepo)
+aspen-core = { git = "https://github.com/brittonr/aspen.git", branch = "main" }
+aspen-testing = { git = "https://github.com/brittonr/aspen.git", branch = "main" }
+aspen-client-api = { git = "https://github.com/brittonr/aspen.git", branch = "main" }
+aspen-wasm-guest-sdk = { git = "https://github.com/brittonr/aspen.git", branch = "main" }
+
+schemars = "0.8"
