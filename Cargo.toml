@@ -7,7 +7,7 @@ resolver = "3"
 
 [workspace.dependencies]
 # Aspen dependencies (from aspen monorepo)
-aspen-core = { git = "https://github.com/brittonr/aspen.git", branch = "main" }
+aspen-core = { path = "../aspen/crates/aspen-core" }
 aspen-testing = { git = "https://github.com/brittonr/aspen.git", branch = "main" }
 aspen-client-api = { git = "https://github.com/brittonr/aspen.git", branch = "main", default-features = false }
 aspen-wasm-guest-sdk = { git = "https://github.com/brittonr/aspen.git", branch = "main" }
